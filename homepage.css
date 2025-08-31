@@ -1,0 +1,66 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f2f5;
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 40px 0;
+}
+
+.pageWrapper {
+    width: 100%;
+    max-width: 1200px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.headerContainer h1 {
+    font-size: 5rem;
+    margin: 0;
+    line-height: 1.2;
+    padding: 0;
+}
+
+.mainContainer {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 40px;
+    width: 100%;
+}
+
+
+.previousSearchesBox {
+    background-color: #fff;
+    border-radius: 12px;
+    padding: 20px;
+    min-height: 300px; 
+    box-shadow: 0 6px 15px rgba(0,0,0,0.08);
+    display: flex;
+    flex-direction: column;
+}
+
+.rightColumn{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.searchBox {
+    background-color: #fff;
+    border-radius: 12px;
+    padding: 20px;
+    min-height: 10px; 
+    box-shadow: 0 6px 15px rgba(0,0,0,0.08);
+}
+
+.infoBox{
+    background-color: #fff;
+    border-radius: 12px;
+    padding: 20px;
+    min-height: 300px; 
+    box-shadow: 0 6px 15px rgba(0,0,0,0.08);
+}
+
